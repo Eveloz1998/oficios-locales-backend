@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="OficiosLocales.Application/OficiosLocales.Application.csproj" />
+    <Project Path="OficiosLocales.Domain/OficiosLocales.Domain.csproj" />
+    <Project Path="OficiosLocales.Infrastructure/OficiosLocales.Infrastructure.csproj" />
+    <Project Path="OficiosLocales.WebAPI/OficiosLocales.WebAPI.csproj" />
+  </Folder>
+</Solution>

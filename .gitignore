@@ -1,0 +1,17 @@
+## Visual Studio
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.userosscache
+*.sln.doccache
+
+## Visual Studio Code
+.vscode/
+
+## Archivos de configuración personal (opcional si no quieres subir tus credenciales locales)
+OficiosLocales.WebAPI/appsettings.Development.json
+
+## Sistema
+[Tt]emp/
+_ReSharper*/
